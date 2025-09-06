@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast App</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app">
+    <div class="main-layout">
+
+      <!-- Left Side -->
+      <div class="left-panel">
+        <!-- Search Bar -->
+        <div class="search-box">
+          <input type="text" id="cityInput" placeholder="Enter city name...">
+          <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <!-- Current Weather -->
+        <div class="current-weather">
+          <h2 id="cityName">City</h2>
+          <p class="temp" id="temperature">-- °C</p>
+          <p class="desc" id="description">--</p>
+        </div>
+
+        <!-- Weekly Forecast -->
+        <h3>This Week</h3>
+        <div class="forecast" id="forecast"></div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="right-panel">
+        <h3>Today's Highlights</h3>
+        <div class="highlights">
+          <div class="card"><i class="fas fa-tint"></i><p>Humidity</p><span id="humidity">--</span>%</div>
+          <div class="card"><i class="fas fa-wind"></i><p>Wind</p><span id="wind">--</span> m/s</div>
+          <div class="card"><i class="fas fa-cloud"></i><p>Clouds</p><span id="clouds">--</span>%</div>
+          <div class="card"><i class="fas fa-tachometer-alt"></i><p>Pressure</p><span id="pressure">--</span> hPa</div>
+          <div class="card"><i class="fas fa-sun"></i><p>Sunrise</p><span id="sunrise">--</span></div>
+          <div class="card"><i class="fas fa-moon"></i><p>Sunset</p><span id="sunset">--</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
